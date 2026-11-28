@@ -1,0 +1,18 @@
+{
+  "_about": "Copy to configs/local_paths.json (git-ignored) and fill in absolute paths on your machine. Keys left empty are optional.",
+  "project11_root": "<path to the #11 project repository: holds 04_RUNS/<RUN_ID>/ (locked predictions and tables), 03_CONFIG/, 01_SOURCE_PROVENANCE/>",
+  "d10a_data_root": "<root of the #11 six-window image / label tree (the member list paths are relative to it)>",
+  "d10a_member_list": "<path to INPUT_MEMBER_LIST.txt of the #11 six windows>",
+  "d10a_file_hashes": "<path to INPUT_FILE_HASHES.csv of the #11 six windows>",
+  "d10a_win_prefix": "<window-directory prefix exactly as written in the inference run's CONFIG_SNAPSHOT.json>",
+  "seaclips_asset_root": "<root of your lawful SeaClips copy (contains extracted/SeaClips/seaclips-*.json)>",
+  "smdplus_objectgt_dir": "<SMD-Plus VIS_Onshore/ObjectGT directory>",
+  "smd_visual_dir": "<SMD Visual directory with <video>/video.avi>",
+  "ffprobe": "<ffprobe executable (ffmpeg 9.0.1 build, SHA in configs/smdplus_s106.json)>",
+  "ffmpeg": "<ffmpeg executable (same build)>",
+  "seaclips_ci_d1_run_dir": "<optional: directory holding tables/D1_PERUNIT_RUN_20261022_092130037.csv and the two D1 reference tables (default <project11_root>/04_RUNS/RUN_20261022_092130037); RUN_MANIFEST.sha256 / RUN_SEAL.txt checked when present>",
+  "seaclips_ci_a2_run_dir": "<optional: directory holding tables/A2_COSTDIST_PERVIDEO_RUN_20261021_125552671.csv and its summary (default <project11_root>/04_RUNS/RUN_20261021_125552671)>",
+  "tools_are_windows_exe_via_wsl": false,
+  "nav_root": "",
+  "banned_media_roots": []
+}

@@ -1,0 +1,40 @@
+{
+  "_about": "S106 dual-GT rescoring of the #11 SMD three windows against SMD-Plus (Table 9). SMD-Plus annotations are not shipped (obtain from Kim et al. 2022); the SMD three-window lab GT is not shipped (see DATA_CARD.md). Paths relative to local roots.",
+  "config": "03_CONFIG/ANALYSIS_CONFIG_D10A_v1.md",
+  "gate_card": "03_CONFIG/PAPER11_D10A_GATE_CARD_v1.1_20261016.md",
+  "inference_run": "RUN_20261016_170015928",
+  "lab_counts": "04_RUNS/RUN_20261016_231348135/tables/level1/D10A_L1_COUNTS_clipA_dedupEXACT_iou050_conf005-095-001_20261016_231713.csv",
+  "expected_sha": {
+    "config": "9316e30c76ee4e10c5c6f2e2a9ca3fbf88bda0be8745334b89ce95a7687266c0",
+    "gate_card": "e68b4dcef38eecc9362545af489c455f2912905a00ad9d82091540c1061a61dc",
+    "file_hashes": "697fdf2fee47bfb12970cfbd7147e3e0e1a7ab3f09cc331f173f0ae437e6e741",
+    "counts": "7fc02474902208579a0f9072c92a5d9920b1a4e8a9b1cb45f37df0b09fa6c26c"
+  },
+  "gate1_card": {"path": "REVIEW_S106_PI_GPT_20261021/S106_GATE1_CARD_20261021.md", "sha256": "f6411d8939450be0fefb0f19f354dfafb519990cdccb611652568d10f52eff7b"},
+  "s79_b1_table": {"path": "REVIEW_S79_PI_GPT_20261018/SCRATCH_S79_B1/S79_B1_SMDPLUS_20261018T220719.csv", "sha256": "ea6c6523ec49db189d823d9c7487ef2806c2a95996b0e4f0737feb8fc3b23d79"},
+  "ffprobe_sha256": "afe05347caaabe479b3c4eae71992b6ec1e11c57266a1d665deb0f9fe9847208",
+  "ffmpeg_sha256": "57c56e369d5b4873b4d93fc1a1d833cb7cd8bc9325c14b05c34ce60b22842d8a",
+  "ff_version": "version 9.0.1-full_build-www.gyan.dev",
+  "class_mapping": {"scoring": "every SMD-Plus ObjectType except Buoy and Other", "ignore": ["Buoy", "Other"],
+                    "size8_plus": "scoring boxes with shortest side x 640/1920 < 8 px become ignore boxes"},
+  "windows": {
+    "B3_01b_SMD_MVI1451_VIS_HAZE": {"mat": "MVI_1451_VIS_Haze_ObjectGT.mat", "mat_sha256": "a64cc2e5788374cd08f64e788993c9f9be54fcc2e8346d63e1a0b8015793f920",
+                                    "N": 439, "first_frame": 51, "avi": "MVI_1451_VIS_Haze/video.avi",
+                                    "avi_sha256": "d7b3f96ca69ddd0331f819011ec87935dfdc4410bec9c868083e37f71451d615"},
+    "B3_01b_SMD_MVI1470_VIS": {"mat": "MVI_1470_VIS_ObjectGT.mat", "mat_sha256": "b55104dd2d86f383476e7e8b2b96dfcc17a50a4bfc0c11ecaf7370ae8ac7e61d",
+                               "N": 266, "first_frame": 51, "avi": "MVI_1470_VIS/video.avi",
+                               "avi_sha256": "75c71ef5f7767ee9b204e01be9948f1c73bbb893319500dfbc06a34807f613fc"},
+    "B3_01b_SMD_MVI1622_VIS": {"mat": "MVI_1622_VIS_ObjectGT.mat", "mat_sha256": "8912ad4d3a7a6f8e470013adc0ce781f5135585cf985210fadc9a972fd1d3ea2",
+                               "N": 309, "first_frame": 51, "avi": "MVI_1622_VIS/video.avi",
+                               "avi_sha256": "3673d84238ef94e6613b1b315ea875aec22d145439b0116d472c39f6dc51ca1a"}
+  },
+  "locked_run": {"run_id": "RUN_20261021_144950190", "seal": "53fd3547d5442ac53f915d5f908a88aeef0e6602851c92c4bce230a773bb8f6e"},
+  "locked_tables": {
+    "PLUS_COUNTS": ["tables/S106_PLUS_COUNTS_RUN_20261021_144950190.csv", "925293d7768c1be6fd74670ebc2486908ea300d8c2dd13ba8cd5b117641cb90b"],
+    "FP_OVERLAP": ["tables/S106_FP_OVERLAP_RUN_20261021_144950190.csv", "53c683e4bc2c334ba3b1f671857521c549b99fa6f98c2f477feab9a6aa4e461d"],
+    "GT_COVERAGE": ["tables/S106_GT_COVERAGE_RUN_20261021_144950190.csv", "f47922aa84aa44c7c4f5a12aa60d04049ab72882da6bc66aeae808467bcaa974"],
+    "RANKS": ["tables/S106_RANKS_RUN_20261021_144950190.csv", "b214b9829fc3b0fc488b92f06bf9cc905f2dcb96e858482e5e3d03ce57cf2c11"],
+    "ALIGN": ["tables/S106_ALIGN_RUN_20261021_144950190.txt", "619dafee99235818d279bf7bc9cc5d2bee07912601d96f5c8bb43b8397716b9a"],
+    "CONFIG": ["tables/S106_CONFIG_RUN_20261021_144950190.txt", "2494c63479da79accc0f9ff0bf7a4995419cca56eee67fb1d30eeed6b24375c3"]
+  }
+}

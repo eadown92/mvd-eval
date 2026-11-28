@@ -1,0 +1,15 @@
+{
+  "_about": "S105 single-global-threshold cost distribution (Table 8), from the A2 COUNTS / DESC / CONFIG of the locked A2 run.",
+  "upstream_run": {"run_id": "RUN_20261020_070541793", "seal": "cafe15c48e22fdb40498c4e6fbe9a3f6d4417c7b4737f258db443bfe47ee9c39"},
+  "tables": {
+    "A2_COUNTS": {"path": "tables/A2_COUNTS_RUN_20261020_070541793.csv", "sha256": "acad68e3cdfebffb94f839f351acaea85e84764a961dc03c468a6061d6aed357"},
+    "A2_DESC": {"path": "tables/A2_DESC_RUN_20261020_070541793.csv", "sha256": "1179044c527ccd10f75df9ab59b94ddf8d6982e715dbe856aead85a96aa15921"},
+    "A2_CONFIG": {"path": "tables/A2_CONFIG_RUN_20261020_070541793.txt", "sha256": "217548c1240dce980fd38aeeddceebb40e2563942e78c9bfa95f91f22128632a"}
+  },
+  "prereg": {"path": "03_CONFIG/S95_PREREG_A2_v1.0.md", "sha256": "18f84a5149cb67b648a820b370200f37095e6cc0c26ad645edfd6cbb2c6e1913"},
+  "locked_run": {"run_id": "RUN_20261021_125552671", "seal": "a15e2398144c9e2eebc77d529046824640b67f2069d51be304b2385550c97b56"},
+  "locked_tables": {
+    "SUMMARY": ["tables/A2_COSTDIST_SUMMARY_RUN_20261021_125552671.csv", "602ab92f9c0bd6e8526961069b05ac2bf1a994794d7a96bb1711a51076dad8d8"],
+    "PERVIDEO": ["tables/A2_COSTDIST_PERVIDEO_RUN_20261021_125552671.csv", "2e58560a5626a75104f996f9b9d0e4ca08912907cc65323d901ec06dcc6295cd"]
+  }
+}

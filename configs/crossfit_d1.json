@@ -1,0 +1,21 @@
+{
+  "_about": "D1 temporal cross-fitting (PREREG D1 v1.0) from the A2 PERFRAME / COUNTS / DESC and the D10A level-1 PERFRAME / P2 of the locked runs.",
+  "a2_run": {"run_id": "RUN_20261020_070541793", "seal": "cafe15c48e22fdb40498c4e6fbe9a3f6d4417c7b4737f258db443bfe47ee9c39"},
+  "d10a_run": {"run_id": "RUN_20261016_231348135", "seal": "4f892915172cfd8ed39dcb7d696499fecdeee7e40c412f9bb4b10067db01975f"},
+  "tables": {
+    "A2_PERFRAME": {"run": "a2_run", "path": "tables/A2_PERFRAME_RUN_20261020_070541793.csv.gz", "sha256": "51f6c5933f106742bb77b8f13d9e17b743501eafacfcf3b722e46cbe6775787d"},
+    "A2_COUNTS": {"run": "a2_run", "path": "tables/A2_COUNTS_RUN_20261020_070541793.csv", "sha256": "acad68e3cdfebffb94f839f351acaea85e84764a961dc03c468a6061d6aed357"},
+    "A2_DESC": {"run": "a2_run", "path": "tables/A2_DESC_RUN_20261020_070541793.csv", "sha256": "1179044c527ccd10f75df9ab59b94ddf8d6982e715dbe856aead85a96aa15921"},
+    "D10A_L1_PERFRAME": {"run": "d10a_run", "path": "tables/level1/D10A_L1_PERFRAME_clipA_dedupEXACT_iou050_conf005-095-001_20261016_231713.csv.gz", "sha256": "90031a6afd486fe87d646396b6a98940586a0c18b5d69b3bc1473a1748568dfd"},
+    "D10A_L1_P2": {"run": "d10a_run", "path": "tables/level1/D10A_L1_P2_clipA_dedupEXACT_iou050_conf005-095-001_20261016_231713.csv", "sha256": "4eef735a0aca28e50e3b88e8c5daed03be0ab9b476bc62ad5b611a9b49c3f4dd"}
+  },
+  "prereg_copy": {"path": "03_CONFIG/S110_PREREG_D1_v1.0.md", "sha256": "2adbc93be18ea1c3dc18fbe92d289d52800e3fc6bc6cf07e8fd0a456468302b9"},
+  "prereg_original": {"path": "REVIEW_S110_PI_GPT_20261021/S110_PREREG_D1_V0_20261021.md", "sha256": "2adbc93be18ea1c3dc18fbe92d289d52800e3fc6bc6cf07e8fd0a456468302b9"},
+  "locked_run": {"run_id": "RUN_20261022_092130037", "seal": "2e0c26f10d0b6ea12012066c8aa75e571445d74e19f0a02c9c89a2197c88e13c"},
+  "locked_tables": {
+    "SUMMARY": ["tables/D1_SUMMARY_RUN_20261022_092130037.csv", "cc8d55194bc36f72d811900ca77955edb366bd0c59e42ebbcb21720472c7d30a"],
+    "READING": ["tables/D1_READING_RUN_20261022_092130037.csv", "bb2e74eec74cfaf11c5681ec97bcab264c6ba5e83ec41095a83a3bcc6fe603b2"],
+    "PERUNIT": ["tables/D1_PERUNIT_RUN_20261022_092130037.csv", "a629b903ae0a66eda04eb43df6b1416986be508569d549e9aa0ee90a74b0393a"],
+    "SIXWIN": ["tables/D1_SIXWIN_RUN_20261022_092130037.csv", "4f91c2597346698c97948a3acee705595dc109babd1f2e8b2ed613b31890a38a"]
+  }
+}

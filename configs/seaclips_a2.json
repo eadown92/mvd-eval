@@ -1,0 +1,23 @@
+{
+  "_about": "A2 SeaClips video-level analysis (PREREG S95_PREREG_A2 v1.0). SeaClips media, annotations and predictions are not shipped; a lawful holder sets seaclips_asset_root. Paths relative to local roots.",
+  "prereg": {"path": "03_CONFIG/S95_PREREG_A2_v1.0.md", "sha256": "18f84a5149cb67b648a820b370200f37095e6cc0c26ad645edfd6cbb2c6e1913"},
+  "ihdr": {"path": "01_SOURCE_PROVENANCE/A2_IHDR_v1.csv", "sha256": "14c8e2a8ed5c43ab92730abd2d495aa6d78fd983705f50e6d013852373d1945e"},
+  "inference_run": {"run_id": "RUN_20261019_210303886", "seal": "f1ae936a31ec33895df41a111ddf2ed196af38e31048c66766f6c8ed9013109b"},
+  "pred_files": {"yolo11n": "raw/PRED_yolo11n_imgsz640_conf0.001_20261019_210808.csv",
+                 "rtdetr-l": "raw/PRED_rtdetr-l_imgsz640_conf0.001_20261019_213044.csv",
+                 "fasterrcnn_r50_fpn_v1": "raw/PRED_fasterrcnn_r50_fpn_v1_imgsz640_conf0.001_20261019_220010.csv"},
+  "frames_files": {"yolo11n": "raw/FRAMES_yolo11n_imgsz640_conf0.001_20261019_210808.csv",
+                   "rtdetr-l": "raw/FRAMES_rtdetr-l_imgsz640_conf0.001_20261019_213044.csv",
+                   "fasterrcnn_r50_fpn_v1": "raw/FRAMES_fasterrcnn_r50_fpn_v1_imgsz640_conf0.001_20261019_220010.csv"},
+  "coco_vid": {"train": {"path": "extracted/SeaClips/seaclips-train.json", "sha256": "edc32bdbd6b792eb83b6daf11e14708232f1f4a9e06153ebebd5bad1caef9b35"},
+               "val": {"path": "extracted/SeaClips/seaclips-val.json", "sha256": "8d3fca689cfd556bd79250172af0e9277c0c27c473a9e7dfc912b7e246c8a324"},
+               "test": {"path": "extracted/SeaClips/seaclips-test.json", "sha256": "524569f50e9a5820e449cfcb27c34744f43de8bc53acd1b07d7a6dc2701c195d"}},
+  "locked_run": {"run_id": "RUN_20261020_070541793", "seal": "cafe15c48e22fdb40498c4e6fbe9a3f6d4417c7b4737f258db443bfe47ee9c39"},
+  "locked_tables": {
+    "COUNTS": ["tables/A2_COUNTS_RUN_20261020_070541793.csv", "acad68e3cdfebffb94f839f351acaea85e84764a961dc03c468a6061d6aed357"],
+    "PERFRAME": ["tables/A2_PERFRAME_RUN_20261020_070541793.csv.gz", "51f6c5933f106742bb77b8f13d9e17b743501eafacfcf3b722e46cbe6775787d"],
+    "GATES": ["tables/A2_GATES_RUN_20261020_070541793.txt", "5095536ff3af589f487571d4debe854454ce50aa1a20208b684219b4f2d0c3cf"],
+    "GATES_JSON": ["tables/A2_GATES_RUN_20261020_070541793.json", "8a369ab00863e0c60d5430d1b05634f64ed10097f77b5b43aafb6af698f41c1a"],
+    "DESC": ["tables/A2_DESC_RUN_20261020_070541793.csv", "1179044c527ccd10f75df9ab59b94ddf8d6982e715dbe856aead85a96aa15921"]
+  }
+}

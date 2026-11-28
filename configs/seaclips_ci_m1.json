@@ -1,0 +1,18 @@
+{
+  "_about": "SeaClips confidence intervals (post hoc; mvd_eval.seaclips_ci level 1, mvd_eval.seaclips_ci_level2 level 2). Inputs: the locked D1 cross-period per-unit table and the locked in-sample gap per-video table (identities in mvd_eval/seaclips_ci.py D1_RUN / A2_RUN). Locked outputs below are the reference of scripts/reproduce.py stages m1 and m1l2. Paths are relative to the run directory.",
+  "inputs": {
+    "d1_run": {"run_id": "RUN_20261022_092130037", "seal": "2e0c26f10d0b6ea12012066c8aa75e571445d74e19f0a02c9c89a2197c88e13c",
+               "analysis_input": ["tables/D1_PERUNIT_RUN_20261022_092130037.csv", "a629b903ae0a66eda04eb43df6b1416986be508569d549e9aa0ee90a74b0393a"],
+               "reference": [["tables/D1_SUMMARY_RUN_20261022_092130037.csv", "cc8d55194bc36f72d811900ca77955edb366bd0c59e42ebbcb21720472c7d30a"],
+                             ["tables/D1_READING_RUN_20261022_092130037.csv", "bb2e74eec74cfaf11c5681ec97bcab264c6ba5e83ec41095a83a3bcc6fe603b2"]]},
+    "a2_run": {"run_id": "RUN_20261021_125552671", "seal": "a15e2398144c9e2eebc77d529046824640b67f2069d51be304b2385550c97b56",
+               "analysis_input": ["tables/A2_COSTDIST_PERVIDEO_RUN_20261021_125552671.csv", "2e58560a5626a75104f996f9b9d0e4ca08912907cc65323d901ec06dcc6295cd"],
+               "reference": [["tables/A2_COSTDIST_SUMMARY_RUN_20261021_125552671.csv", "602ab92f9c0bd6e8526961069b05ac2bf1a994794d7a96bb1711a51076dad8d8"]]}
+  },
+  "locked_run": {"run_id": "RUN_20261128_110351176", "seal": "1409076c6fe7e441bc6c78014226d36d47e7142316a743600826efecb5784116"},
+  "locked_tables": {
+    "SUMMARY": ["tables/SEACLIPS_CI_SUMMARY_RUN_20261128_110351176_20261128T110439.csv", "bb8c82aa69c800c28c0efb332c8fdf462f59ab3ad5249e6ac0af4e33df810c0b"],
+    "STRAT": ["tables/SEACLIPS_CI_STRAT_RUN_20261128_110351176_20261128T110439.csv", "519550163bfc69b8fae07bf2de6fa23a0544e4c6e08f353d48a2aba01c7b4b7a"],
+    "GAP": ["tables/SEACLIPS_CI_GAP_RUN_20261128_110351176_20261128T110439.csv", "c2ee24d38bccd2dbdd4d915aa56fca20dd58bb34e78ecaf148b4da00c24d74ad"]
+  }
+}

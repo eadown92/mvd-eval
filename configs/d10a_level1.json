@@ -1,0 +1,32 @@
+{
+  "_about": "D10A level-1 scoring of the six #11 windows (IoU 0.50, clip A, exact dedup, k = 5..95). Paths relative to local roots (configs/local_paths.json). Locked spec = REAL_SPEC of d10a_level1_analysis.py without win_prefix.",
+  "inference_run": "RUN_20261016_170015928",
+  "scoring_run": "RUN_20261016_231348135",
+  "scoring_run_seal": "4f892915172cfd8ed39dcb7d696499fecdeee7e40c412f9bb4b10067db01975f",
+  "config": "03_CONFIG/ANALYSIS_CONFIG_D10A_v1.md",
+  "gate_card": "03_CONFIG/PAPER11_D10A_GATE_CARD_v1.1_20261016.md",
+  "locked_tables": {
+    "COUNTS": ["tables/level1/D10A_L1_COUNTS_clipA_dedupEXACT_iou050_conf005-095-001_20261016_231713.csv", "7fc02474902208579a0f9072c92a5d9920b1a4e8a9b1cb45f37df0b09fa6c26c"],
+    "PERFRAME": ["tables/level1/D10A_L1_PERFRAME_clipA_dedupEXACT_iou050_conf005-095-001_20261016_231713.csv.gz", "90031a6afd486fe87d646396b6a98940586a0c18b5d69b3bc1473a1748568dfd"]
+  },
+  "spec": {
+    "config_sha256": "9316e30c76ee4e10c5c6f2e2a9ca3fbf88bda0be8745334b89ce95a7687266c0",
+    "gate_sha256": "e68b4dcef38eecc9362545af489c455f2912905a00ad9d82091540c1061a61dc",
+    "seal": "6cf58629c81123398e951e3e37bfb6a9632b62d81a5a07481f0b0893b30af4d1",
+    "member_list_sha256": "34ada2d3b048f80995c9c50fd1f20ffa6121666f7f76c7a2057da17917459a55",
+    "pred_files": {
+      "yolo11n": ["raw/PRED_yolo11n_imgsz640_conf0.001_20261016_170308.csv", "fbaf8e0766144a98da07b6f123bfb48e83c3ceb800e3521a4683d971326933d9"],
+      "rtdetr-l": ["raw/PRED_rtdetr-l_imgsz640_conf0.001_20261016_170410.csv", "8a7a1f634946f046a715aad4aa0fcbe59c04e60a614954982d6d7a9c3faf418f"],
+      "fasterrcnn_r50_fpn_v1": ["raw/PRED_fasterrcnn_r50_fpn_v1_imgsz640_conf0.001_20261016_170533.csv", "a75392271ac79c43a2976dec51fd2157e1597b2985876b63988444b1955c289c"]
+    },
+    "frames_files": {
+      "yolo11n": ["raw/FRAMES_yolo11n_imgsz640_conf0.001_20261016_170308.csv", "41464cc8059d84f63f68d6f81f16c0f4efa8c8bea68f3bb26016981c79cdb881"],
+      "rtdetr-l": ["raw/FRAMES_rtdetr-l_imgsz640_conf0.001_20261016_170410.csv", "ce5d49168a7e1d0e975c8c70a86b086749f8e408929174bc31b92839b5f48f9c"],
+      "fasterrcnn_r50_fpn_v1": ["raw/FRAMES_fasterrcnn_r50_fpn_v1_imgsz640_conf0.001_20261016_170533.csv", "e4fcece736545fe3f3d94901f86084829b462ebff8817e75eb6710523a64b00e"]
+    },
+    "frames_total": 1798,
+    "gt_total": 1859,
+    "gt_per_window": {"B3_01_IPATCH_RGB11_ANCHOR": 226, "B3_01_IPATCH_RGB12_FORMAL": 459, "B3_01_IPATCH_RGB14_FORMAL": 524,
+                      "B3_01b_SMD_MVI1451_VIS_HAZE": 279, "B3_01b_SMD_MVI1470_VIS": 174, "B3_01b_SMD_MVI1622_VIS": 197}
+  }
+}
