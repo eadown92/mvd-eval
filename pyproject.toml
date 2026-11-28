@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mvd-eval"
+version = "0.1.0"
+description = "Evaluation package for the #11 maritime video detection study (scoring onwards, from locked predictions)"
+readme = "README.md"
+license = {text = "MIT (code); data/aggregates: see DATA_CARD.md"}
+requires-python = ">=3.12"
+dependencies = [
+    "numpy==2.5.4",
+    "scipy==1.18.1",
+]
+
+[project.optional-dependencies]
+plots = ["matplotlib==3.11.2"]
+
+[tool.setuptools]
+packages = ["mvd_eval"]

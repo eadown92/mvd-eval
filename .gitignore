@@ -1,0 +1,29 @@
+# reproduction outputs (never committed)
+repro_out/
+repro_out_*/
+# figure regeneration outputs (never committed)
+plots_out/
+# machine-specific roots (personal paths)
+configs/local_paths.json
+# images / video (none may be committed)
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.tiff
+*.gif
+*.avi
+*.mp4
+*.mov
+*.mkv
+# datasets that must never be copied in
+SeaClips/
+**/SeaClips/
+smd_plus/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
