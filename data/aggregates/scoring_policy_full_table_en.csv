@@ -1,0 +1,7 @@
+﻿Threshold,Detector,Target-oriented GT F1 (rank),SMD-Plus F1 (rank),SMD-Plus recall,SMD-Plus F1 excluding small boxes (rank),Original FP overlapping SMD-Plus vessel boxes: pooled / MVI1470
+0.25,YOLO11n,0.353（1）,0.589（3）,0.453,0.623（3）,74.6%／82.9%
+0.25,RT-DETR-L,0.247（2）,0.753（1）,0.690,0.779（1）,76.6%／82.1%
+0.25,Faster R-CNN,0.206（3）,0.616（2）,0.614,0.644（2）,54.7%／58.8%
+0.65,YOLO11n,0.683（1）,0.313（3）,0.186,0.338（3）,89.0%／90.0%
+0.65,RT-DETR-L,0.310（3）,0.724（1）,0.581,0.765（1）,89.4%／83.4%
+0.65,Faster R-CNN,0.312（2）,0.662（2）,0.530,0.699（2）,77.8%／83.3%
