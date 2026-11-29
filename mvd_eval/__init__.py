@@ -9,4 +9,4 @@ Modules: level1 (six windows), level1_iou030, seaclips, costdist, smdplus, cross
 seaclips_ci_level2 (independent level 2), paths.
 Each analysis module keeps its own audit hook; run them in separate processes (scripts/reproduce.py does).
 """
-__version__ = "0.1.0"
+__version__ = "1.0.0"
