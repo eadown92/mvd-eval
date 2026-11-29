@@ -2,8 +2,7 @@
 
 Mapping between the analysis names used everywhere else in this package and the figure, table and supplementary-material
 numbers of the English manuscript (CVIU submission version, November 2026: Figs. 1–6, Tables 1–10, Algorithms 1–2,
-Supplementary Materials 1–4 with Tables S1.1–S4.2 and Figs. S1.1–S1.2). **This is the only file in the package that
-carries manuscript numbers**; update it when the numbering changes.
+a single Supplementary Materials document with sections S1–S4 and Figs. S1.1–S1.2). Table identifiers match the previous supplement. The former S1.7 summary is covered by the tables listed below.
 
 Status (one per row):
 
@@ -38,10 +37,30 @@ Figures 4–6 are additionally regenerated from the aggregate tables in `data/ag
 | SeaClips: pre-specified sensitivity analyses | Table S2.2 | `mvd_eval.seaclips` | supported (synthetic tests only) | not compared by `scripts/reproduce.py`; the locked output was compared separately once (2026-11-27) |
 | SeaClips: in-sample gap distribution | Table 8 | `mvd_eval.costdist` | supported (reproduction compared) | stage s105 |
 | SeaClips: uncertainty of the in-sample gap (post hoc bootstrap) | Table S2.1 | `mvd_eval.seaclips_ci`, `mvd_eval.seaclips_ci_level2` | supported (reproduction compared) | stages m1, m1l2 (GAP table) |
-| SeaClips: cross-segment evaluation (contiguous halves; sensitivity splits) | Table 9; Tables S3.1, S3.2; Fig. 5 (medians, IQR, signs) | `mvd_eval.crossfit`; `scripts/plots/fig5.py` | supported (reproduction compared) | stage d1; figure regenerated from `data/aggregates/` |
+| SeaClips: cross-segment evaluation (contiguous halves; sensitivity splits) | Table 9; Table S3.1; Fig. 5 (medians, IQR, signs) | `mvd_eval.crossfit`; `scripts/plots/fig5.py` | supported (reproduction compared) | stage d1; figure regenerated from `data/aggregates/`. S3.1 presents sensitivity splits. Table 9 gives the H2 results |
+| Six exploratory windows: descriptively assessed temporal splits | Table S3.2 | `mvd_eval.crossfit` | supported (reproduction compared) | stage d1, SIXWIN (36 rows). Full data are provided in the Supplementary Materials |
 | SeaClips: cross-segment uncertainty (post hoc bootstrap, stratified, leave-one-camera-group-out) | Tables S3.5–S3.7; Fig. 5 (intervals) | `mvd_eval.seaclips_ci`, `mvd_eval.seaclips_ci_level2`; `scripts/plots/fig5.py` | supported (reproduction compared) | stages m1, m1l2 (SUMMARY, STRAT tables) |
 | SeaClips: post hoc leave-one-video-out threshold selection; weather label by camera | Tables S3.3, S3.4 | — | not included | optional item, not selected; per-video thresholds and video identifiers are not distributed |
-| SMD: detection target and scoring rule comparison (SMD-Plus rescoring) | Fig. 6; Table S1.8 | `mvd_eval.smdplus`; `scripts/plots/fig4_fig6.py` | supported (reproduction compared) | stage s106 (counts, ranks, false-positive overlap); figure regenerated from `data/aggregates/scoring_policy_full_table_en.csv`; SMD box ground truth not distributed |
+| SMD: detection target and scoring rule comparison (SMD-Plus rescoring) | Fig. 6; Table S1.8 | `mvd_eval.smdplus`; `scripts/plots/fig4_fig6.py` | supported (reproduction compared) | stage s106 (counts, ranks, false-positive overlap) in the original rescoring environment. Figure regenerated from `data/aggregates/scoring_policy_full_table_en.csv`; SMD box ground truth not distributed |
 | SMD: annotation-scope t* comparison | Table S1.5; Fig. S1.1 | `mvd_eval.smdplus` (input counts) | not included | the t* comparison and its figure are not ported; their input counts are compared in stage s106 |
-| task-requirement examples; detector-level summary | Tables S1.6, S1.7 | — | not included | manuscript summaries only (sources in the study's record); no package runner |
-| IPATCH thermal windows | Table 10; Tables S4.1, S4.2 | — | not included | optional item, not selected; thermal inputs are IPATCH-derived (on hold) |
+| illustrative task requirements | Table S1.6 | — | not included | post hoc examples derived from the published tables |
+| former detector-level summary | former Table S1.7 | — | not included | source values appear in Tables 5, 7–10, Sections 4.1–4.2 and Tables S1.2, S1.8 and S3.3 |
+| IPATCH thermal windows | Table 10; Tables S4.1, S4.2 | — | not included | S4.2 contains both threshold-summary blocks. The independent cross-environment check covered grid counts and Table 10, and thermal inputs are IPATCH-derived (not included in this release) |
+
+## CSV crosswalk
+
+The article's editable Supplementary Materials contain the reported tables. The equivalent and extended aggregate
+data in this package may be used for numerical verification. The submission CSV names are given for reviewers
+who receive the separate attachments.
+
+| Article item | Submission CSV | Repository path and scope |
+|---|---|---|
+| Fig. 4 and Table 6 | — | `data/aggregates/figure4_curve_input_VERIFIED.csv` and `data/aggregates/figure4_optima_from_manuscript.csv` |
+| Table 9, S3.1, Fig. 5 observed medians, IQR and signs | — | `data/aggregates/figure5_all12_LOCKED_SUMMARY.csv` contains all four split groups |
+| Fig. 6 and Table S1.8 | `S1.8_SMD_scoring_comparison.csv` | `data/aggregates/S1.8_SMD_scoring_comparison.csv`, identical to the submission CSV; `data/aggregates/scoring_policy_full_table_en.csv`, the same values with the column labels read by the figure script |
+| Table S2.1 | `SeaClips_whole_video_gap.csv` | `data/aggregates/m1/SEACLIPS_CI_GAP_RUN_20261128_110351176_20261128T110439.csv`, identical gap output |
+| Table S3.5 and Fig. 5 nominal intervals | `SeaClips_bootstrap_summary.csv` | `data/aggregates/m1/SEACLIPS_CI_SUMMARY_RUN_20261128_110351176_20261128T110439.csv`, identical unstratified output |
+| Tables S3.6 and S3.7 | `SeaClips_group_sensitivity.csv` | `data/aggregates/m1/SEACLIPS_CI_STRAT_RUN_20261128_110351176_20261128T110439.csv`, identical output. Column `analysis` distinguishes stratified and omission rows |
+
+See [DATA_CARD.md](DATA_CARD.md) for sources and rights. Restricted third-party assets are obtained from their
+providers where available. The released code and aggregate tables can be used without redistributing these assets.

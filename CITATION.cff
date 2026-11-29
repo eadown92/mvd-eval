@@ -1,15 +1,13 @@
-# DRAFT (release candidate). Authors, affiliations, ORCID iDs, DOI, repository URL and release date are left empty
-# on purpose and must be filled in by the PI before release.
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "mvd_eval: evaluation package for Confidence Thresholds for Object Detection in Changing Scenes: Video-Specific Optimal Operating Points and Within-Video Temporal Evaluation in Maritime Video"
-version: "0.1.0"
+version: "1.0.0"
 authors:
-  - family-names: ""
-    given-names: ""
-    affiliation: ""
-    orcid: ""
+  - family-names: "Chan"
+    given-names: "Yi-Tung"
+    affiliation: "Department of Information Engineering, I-Shou University, Kaohsiung, Taiwan"
+    orcid: "https://orcid.org/0000-0001-5333-0407"
 license: MIT
 abstract: "Evaluation package that recomputes, from locked detector-prediction files and locked intermediate tables, the per-frame matching, confidence-threshold sweep, per-video and pooled F1-maximising thresholds, in-sample gap, cross-segment evaluation, SMD-Plus rescoring and post hoc SeaClips bootstrap intervals reported in the manuscript, compares every recomputed table with the locked outputs, and regenerates Figures 4-6 from published aggregate tables. Code: MIT; the aggregate tables in data/aggregates/ are derived from third-party datasets (see DATA_CARD.md)."
 keywords:
@@ -19,15 +17,4 @@ keywords:
   - temporal evaluation
   - scoring rules
   - maritime vision
-repository-code: ""
-doi: ""
-date-released: ""
-preferred-citation:
-  type: article
-  title: "Confidence Thresholds for Object Detection in Changing Scenes: Video-Specific Optimal Operating Points and Within-Video Temporal Evaluation in Maritime Video"
-  authors:
-    - family-names: ""
-      given-names: ""
-  journal: ""
-  year: ""
-  doi: ""
+repository-code: "https://github.com/eadown92/mvd-eval"

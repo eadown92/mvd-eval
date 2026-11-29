@@ -3,11 +3,7 @@
 `mvd_eval` recomputes the evaluation results of the study *Confidence Thresholds for Object Detection in Changing
 Scenes: Video-Specific Optimal Operating Points and Within-Video Temporal Evaluation in Maritime Video* from its locked
 detector-prediction files and locked intermediate tables, compares every recomputed table cell by cell with the locked
-outputs of the study, and regenerates Figures 4–6 from published aggregate tables.
-
-> **Pre-release note (to be removed at publication).** This is a release candidate. The IPATCH box files in
-> `data/ipatch_boxes/` of the working repository are on hold and are not part of the release candidate until the terms
-> of the original IPATCH data have been confirmed (see `DATA_CARD.md`).
+outputs of the study, and regenerates Figures 4–6 from the included aggregate tables.
 
 ## What the package covers
 
@@ -19,6 +15,11 @@ outputs of the study, and regenerates Figures 4–6 from published aggregate tab
   study, which are read in place (read-only) and are not distributed with this package.
 - `TABLE_MAP.md` lists every figure, table and supplementary item of the manuscript, the analysis behind it and its
   status in this package.
+- [Recorded inference environment and checkpoint identifiers](INFERENCE_ENVIRONMENT.md) gives the model versions,
+  preprocessing and checkpoint digests. Download model weights from their upstream providers.
+- The companion Supplementary Materials use sections S1–S4 in one file. The retained tables keep their original
+  identifiers. See the [CSV crosswalk](TABLE_MAP.md#csv-crosswalk) for machine-readable counterparts.
+
 
 | analysis | module | recomputed and compared by `scripts/reproduce.py` (stage) |
 |---|---|---|
@@ -39,7 +40,7 @@ The package distinguishes five levels of verification. Each statement in this re
 | level | what it shows | how | in this package |
 |---|---|---|---|
 | 1. synthetic tests | the code paths behave as specified on small generated data | `python -B -m unittest discover -s tests` | all modules; no real data needed |
-| 2. frozen-input recomputation | the package recomputes the locked tables from the locked inputs, cell by cell | `python -B scripts/reproduce.py` (licence holders; `REPRO_CHECK.md` is the record) | stages d10a, a2, s105, s106, d1, m1, m1l2 |
+| 2. fixed-input recomputation | the package recomputes the locked tables from the locked inputs, cell by cell | `python -B scripts/reproduce.py` (licence holders; `REPRO_CHECK.md` is the record) | stages d10a, a2, s105, s106, d1, m1, m1l2 |
 | 3. cross-environment scoring | an independent implementation in a different environment gives the same scores from the same frozen predictions | separate study record (thermal windows, manuscript Section 3.7) | not part of this package |
 | 4. figure regeneration | Figures 4–6 are redrawn from the published aggregate tables and the drawn values equal the study's plot values | `scripts/plots/` (needs matplotlib) | Figures 4, 5, 6 |
 | 5. end-to-end inference | detector inference on the original videos reproduces the predictions | — | **not covered** |
@@ -120,9 +121,7 @@ is excluded from version control.
 
 ## Limitations
 
-- All thresholds are **in-sample**: t\* and the pooled threshold are chosen on the same data on which they are
-  evaluated. The cross-segment evaluation selects on one time segment and evaluates on another segment of the same
-  video; it is **not an independent validation**.
+- The whole-video thresholds t\* and the pooled threshold are **in-sample**: each is chosen on the same frames on which it is evaluated. The cross-segment evaluation selects a threshold on one time segment and evaluates it on another segment of the same video. It is a **within-video held-out** check, not an independent validation on other videos or datasets.
 - The SeaClips bootstrap intervals are **post hoc and descriptive**; they hold the selected thresholds fixed and treat
   videos as independent although videos share cameras and scenes.
 - **No raw data are included**: no video, image, annotation, prediction, or per-video / per-frame output of SeaClips,

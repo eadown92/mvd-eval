@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mvd-eval"
-version = "0.1.0"
+version = "1.0.0"
 description = "Evaluation package for the #11 maritime video detection study (scoring onwards, from locked predictions)"
 readme = "README.md"
 license = {text = "MIT (code); data/aggregates: see DATA_CARD.md"}
